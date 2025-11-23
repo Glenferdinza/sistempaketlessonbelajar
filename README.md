@@ -66,7 +66,7 @@ Before running this application, ensure you have the following installed:
 
 ```vb
 
-Private Shared connectionString As String = "server=localhost;database=sistem\_paket\_lesson;user=root;password=your\_password"
+Private Shared connectionString As String = "server=localhost;database=sistem_paket_lesson;user=root;password=your_password"
 
 ```
 
@@ -88,7 +88,7 @@ git clone https: /github.com/Glenferdinza/sistempaketlessonbelajar.git
 
 ```
 
-2. Open the solution file `Sistem\_Paket\_Lesson\_Pelajar.sln` in Visual Studio 2022
+2. Open the solution file `Sistem_Paket_Lesson_Pelajar.sln` in Visual Studio 2022
 
 3. Restore NuGet packages:
 
@@ -172,7 +172,7 @@ OR
 
 ```
 
-Sistem\_Paket\_Lesson\_Pelajar/
+Sistem_Paket_Lesson_Pelajar
 
 |-- Database/
 
