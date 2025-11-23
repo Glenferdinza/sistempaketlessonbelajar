@@ -1,94 +1,68 @@
-\# Sistem Paket Lesson Pelajar
-
-
+# Sistem Paket Lesson Pelajar
 
 A comprehensive learning package management system built with VB.NET and MySQL, designed to facilitate course package purchases and management for students and administrators.
 
-
-
-\## Description
-
-
+## Description
 
 Sistem Paket Lesson Pelajar is a desktop application that provides a complete platform for managing educational course packages. The system features two main roles: users (students) who can browse, purchase, and manage their course packages, and administrators who can manage users and course packages through an intuitive dashboard.
 
-
-
-\### Key Features
-
-
-
-\*\*For Users:\*\*
-
-\- User registration and authentication
-
-\- Browse available course packages
-
-\- View detailed package information including price, modules, and certification status
-
-\- Purchase packages using credit card payment (demo mode)
-
-\- Manage user profile (update username and password)
-
-\- View purchased packages and transaction history
+### Key Features
 
 
 
-\*\*For Administrators:\*\*
+**For Users:**
 
-\- Secure admin authentication
+- User registration and authentication
 
-\- Modern dashboard interface with card-based menu system
+- Browse available course packages
 
-\- Complete CRUD operations for user management
+- View detailed package information including price, modules, and certification status
 
-\- Complete CRUD operations for course package management
+- Purchase packages using credit card payment (demo mode)
 
-\- Monitor system data and transactions
+- Manage user profile (update username and password)
 
+- View purchased packages and transaction history
 
+**For Administrators:**
 
-\### Technology Stack
+- Secure admin authentication
 
+- Modern dashboard interface with card-based menu system
 
+- Complete CRUD operations for user management
 
-\- \*\*Frontend:\*\* Windows Forms (VB.NET)
+- Complete CRUD operations for course package management
 
-\- \*\*Backend:\*\* VB.NET (.NET 8.0)
+- Monitor system data and transactions
 
-\- \*\*Database:\*\* MySQL 5.7+
+### Technology Stack
 
-\- \*\*IDE:\*\* Visual Studio 2022
+- **Frontend:** Windows Forms (VB.NET)
 
+- **Backend:** VB.NET (.NET 8.0)
 
+- **Database:** MySQL 5.7+
 
-\## Prerequisites
+- **IDE:** Visual Studio 2022
 
-
+## Prerequisites
 
 Before running this application, ensure you have the following installed:
 
+1. Visual Studio 2022 or later with .NET Desktop Development workload
 
+2. .NET 8.0 SDK
 
-1\. Visual Studio 2022 or later with .NET Desktop Development workload
+3. MySQL Server 5.7 or later
 
-2\. .NET 8.0 SDK
+4. MySQL Connector/NET (NuGet package will be restored automatically)
 
-3\. MySQL Server 5.7 or later
+## Database Setup
 
-4\. MySQL Connector/NET (NuGet package will be restored automatically)
+1. Install and start MySQL Server on your local machine
 
-
-
-\## Database Setup
-
-
-
-1\. Install and start MySQL Server on your local machine
-
-
-
-2\. Update the database connection string in `DatabaseHelper.vb` if needed:
+2. Update the database connection string in `DatabaseHelper.vb` if needed:
 
 ```vb
 
@@ -96,147 +70,105 @@ Private Shared connectionString As String = "server=localhost;database=sistem\_p
 
 ```
 
+3. Create the database by running the SQL script:
 
-
-3\. Create the database by running the SQL script:
-
-&nbsp;- Open MySQL Command Line or MySQL Workbench
+&nbsp;  - Open MySQL Command Line or MySQL Workbench
 
 &nbsp;  - Execute the `CreateDatabase.sql` file located in the `Database` folder
 
 &nbsp;  - This will create the database schema and insert sample data
 
+## Installation and Running
 
-
-\## Installation and Running
-
-
-
-1\. Clone this repository:
+1. Clone this repository:
 
 ```bash
 
-git clone https://github.com/Glenferdinza/sistempaketlessonbelajar.git
+git clone https: /github.com/Glenferdinza/sistempaketlessonbelajar.git
 
 ```
 
+2. Open the solution file `Sistem\_Paket\_Lesson\_Pelajar.sln` in Visual Studio 2022
 
-
-2\. Open the solution file `Sistem\_Paket\_Lesson\_Pelajar.sln` in Visual Studio 2022
-
-
-
-3\. Restore NuGet packages:
+3. Restore NuGet packages:
 
 &nbsp;  - Right-click on the solution in Solution Explorer
 
 &nbsp;  - Select "Restore NuGet Packages"
 
-
-
-4\. Build the solution:
+4. Build the solution:
 
 &nbsp;  - Press `Ctrl + Shift + B` or
 
 &nbsp;  - Go to Build > Build Solution
 
-
-
-5\. Run the application:
+5. Run the application:
 
 &nbsp;  - Press `F5` or
 
 &nbsp;  - Click the Start button in Visual Studio
 
+## Default Login Credentials
 
+**Admin Login:**
+   
+- Code: ADMIN001
 
-\## Default Login Credentials
-
-
-
-\*\*Admin Login:\*\*
-
-\- Code: ADMIN001
-
-\- Password: admin123
-
-
+- Password: admin123
 
 OR
 
+- Code: ADMIN002
 
+- Password: admin456
 
-\- Code: ADMIN002
+**User Login:**
 
-\- Password: admin456
+- Username: Admin
 
-
-
-\*\*User Login:\*\*
-
-\- Username: Admin
-
-\- Password: Admin123
-
-
+- Password: Admin123
 
 OR
 
+- Username: User1
 
+- Password: user123
 
-\- Username: User1
+## Usage
 
-\- Password: user123
+### For Users
 
+1. Launch the application and select "Login sebagai User"
 
+2. Login with existing credentials or register a new account
 
-\## Usage
+3. Browse available course packages
 
+4. Click "View Offers" to see package details
 
+5. Click "Beli Paket" to purchase a package
 
-\### For Users
+6. Fill in payment information or use "USE DUMMY CARD" for testing
 
+7. Confirm payment to complete the purchase
 
+### For Administrators
 
-1\. Launch the application and select "Login sebagai User"
+1. Launch the application and select "Login sebagai Admin"
 
-2\. Login with existing credentials or register a new account
+2. Login with admin credentials
 
-3\. Browse available course packages
-
-4\. Click "View Offers" to see package details
-
-5\. Click "Beli Paket" to purchase a package
-
-6\. Fill in payment information or use "USE DUMMY CARD" for testing
-
-7\. Confirm payment to complete the purchase
-
-
-
-\### For Administrators
-
-
-
-1\. Launch the application and select "Login sebagai Admin"
-
-2\. Login with admin credentials
-
-3\. From the dashboard, choose:
+3. From the dashboard, choose:
 
 &nbsp;  - "KELOLA USER" to manage users (add, edit, delete)
 
 &nbsp;  - "KELOLA PAKET" to manage course packages (add, edit, delete)
 
-4\. Use the data grid to view and select records
+4. Use the data grid to view and select records
 
-5\. Use the form panel to input or modify data
+5. Use the form panel to input or modify data
 
-
-
-\## Project Structure
-
-
+## Project Structure
 
 ```
 
@@ -282,117 +214,44 @@ Sistem\_Paket\_Lesson\_Pelajar/
 
 ```
 
-
-
-\## Database Schema
-
-
+## Database Schema
 
 The system uses 6 main tables:
 
+- `admin` - Administrator credentials
 
+- `users` - User/student accounts
 
-\- `admin` - Administrator credentials
+- `paket` - Course packages
 
-\- `users` - User/student accounts
+- `transaksi` - Purchase transactions
 
-\- `paket` - Course packages
+- `user\_paket` - User-owned packages
 
-\- `transaksi` - Purchase transactions
+- `user\_aktivitas` - User activity logs
 
-\- `user\_paket` - User-owned packages
+## Known Limitations
 
-\- `user\_aktivitas` - User activity logs
+- Payment system uses dummy data for demonstration
 
+- No email verification for registration
 
+- No password recovery mechanism
 
-\## Security Notes
+- Limited to local database deployment
 
+- Single-language support (Indonesian)
 
-
-This is a demonstration/educational project. For production use, please implement:
-
-
-
-\- Password hashing (BCrypt or Argon2)
-
-\- SSL/TLS for database connections
-
-\- Input sanitization and validation
-
-\- Real payment gateway integration
-
-\- Session encryption
-
-\- Error logging and monitoring
-
-
-
-\## Known Limitations
-
-
-
-\- Payment system uses dummy data for demonstration
-
-\- No email verification for registration
-
-\- No password recovery mechanism
-
-\- Limited to local database deployment
-
-\- Single-language support (Indonesian)
-
-
-
-\## Future Enhancements
-
-
-
-Potential improvements for future versions:
-
-
-
-\- Integration with real payment gateways
-
-\- Email notification system
-
-\- Multi-language support
-
-\- Mobile responsive design
-
-\- Advanced reporting and analytics
-
-\- Course progress tracking
-
-\- Certificate generation
-
-\- Dark mode theme
-
-
-
-\## License
-
-
+## License
 
 This project is created for educational purposes.
 
+## Created By
 
-
-\## Created By
-
-
-
-\*\*Glenferdinza\*\*
-
-
+**Glenferdinza**
 
 GitHub: https://github.com/Glenferdinza
 
-
-
 ---
 
-
-
 For issues, questions, or contributions, please open an issue on the GitHub repository.
-
